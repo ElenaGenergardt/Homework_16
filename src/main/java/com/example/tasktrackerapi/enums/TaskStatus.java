@@ -1,0 +1,7 @@
+package com.example.tasktrackerapi.enums;
+
+public enum TaskStatus {
+    TODO,
+    IN_PROGRESS,
+    DONE
+}
